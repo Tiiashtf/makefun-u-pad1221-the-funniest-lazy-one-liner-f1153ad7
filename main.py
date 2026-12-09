@@ -25,6 +25,7 @@ CANDIDATES = [
     ("My ambition has been buffering at 99% since 2019.", 3, 3, 4),
     ("I bought a planner to get organised; it's still in the bag, organising itself.", 3, 4, 4),
     ("My bed and I are in a committed relationship; my alarm clock is just jealous.", 3, 2, 4),
+    ("I don't chase my dreams; they know where I live and can come to me.", 3, 3, 5),
 ]
 
 # Phrases so worn out they cost a line its freshness on sight.
